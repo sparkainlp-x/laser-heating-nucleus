@@ -1,0 +1,88 @@
+{
+  "A": {
+    "metrics": {
+      "ring_err": {
+        "continuous": 0.06837289906522961,
+        "p40": 0.06837289906522961,
+        "p8": 0.06837289906522961,
+        "p120": 0.06837289906522961,
+        "no_heat": 0.06837289906522961,
+        "const_equal": 0.10277454274650205,
+        "reheat": 0.06837289906522961,
+        "linear": 0.06837289906522961,
+        "ring_target": 0.06837289906522961,
+        "pair_target_pair12": 0.06837290183776544,
+        "all_pair12": 0.06837289906522961,
+        "pattern_correct": 0.06837289906522961,
+        "pattern_wrong": 0.07722071523439553,
+        "wrong_identity_gate": 0.06837289906522961,
+        "wrong_set_gate": 0.07722071523439553,
+        "dark_recal": 0.06837289906522961,
+        "dark_sham": 1.4155076993857774,
+        "combined": 0.06837289906522961,
+        "combined_spread": 0.5847652229059207,
+        "combined_max_r": 1.6000000000000003,
+        "identity_maxdiff": 0.0
+      }
+    },
+    "claims": {
+      "M1": false,
+      "M2": false,
+      "M3": true,
+      "M4": false,
+      "M5": false,
+      "M6": false,
+      "M7": false,
+      "M8": true,
+      "M9": true,
+      "M10": true,
+      "M11": false,
+      "M12": true,
+      "M13": false
+    },
+    "score": "5/13"
+  },
+  "B": {
+    "metrics": {
+      "ring_err": {
+        "continuous": 0.06043353741343481,
+        "p40": 0.06043353741343481,
+        "p8": 0.06043353741343481,
+        "p120": 0.06043353741343481,
+        "no_heat": 0.06043353741343481,
+        "const_equal": 0.0993549282416839,
+        "reheat": 0.06043353741343481,
+        "linear": 0.06043353741343481,
+        "ring_target": 0.06043353741343481,
+        "pair_target_pair12": 0.06043353734690464,
+        "all_pair12": 0.060433537413434796,
+        "pattern_correct": 0.06043353741343481,
+        "pattern_wrong": 0.06043353741343481,
+        "wrong_identity_gate": 0.06043353741343481,
+        "wrong_set_gate": 0.06043353741343481,
+        "dark_recal": 0.06043353741343481,
+        "dark_sham": 1.4153632958835554,
+        "combined": 0.06043353741343481,
+        "combined_spread": 0.5847007516135632,
+        "combined_max_r": 1.6000000000000005,
+        "identity_maxdiff": 0.0
+      }
+    },
+    "claims": {
+      "M1": false,
+      "M2": false,
+      "M3": true,
+      "M4": false,
+      "M5": false,
+      "M6": true,
+      "M7": false,
+      "M8": false,
+      "M9": true,
+      "M10": false,
+      "M11": false,
+      "M12": true,
+      "M13": false
+    },
+    "score": "4/13"
+  }
+}
